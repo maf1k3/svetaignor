@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="1600" viewBox="0 0 1200 1600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f7f5"/>
+      <stop offset="1" stop-color="#eaeae6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#g)"/>
+  <rect x="40" y="40" width="1120" height="1520" fill="none" stroke="#c9a227" stroke-width="3" opacity="0.6"/>
+  <g transform="translate(0,90)" opacity="0.9">
+    <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="64" fill="#111">Место для фото Светланы</text>
+    <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="28" fill="#666">замените файл в /img</text>
+  </g>
+</svg>
